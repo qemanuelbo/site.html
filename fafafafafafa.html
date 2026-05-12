@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventura Épica</title>
+  <style>
+    /* Estilo da tela inicial */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc); /* Fundo gradiente */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .tela-inicial {
+      text-align: center;
+      color: white;
+      padding: 40px;
+      border-radius: 15px;
+      background-color: rgba(0,0,0,0.5); /* Fundo semi-transparente */
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 40px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: #ffcc00;
+      color: #333;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffaa00;
+    }
+
+    /* Oculta a tela da aventura inicialmente */
+    #aventura {
+      display: none;
+      text-align: center;
+      color: #333;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Tela Inicial -->
+  <div class="tela-inicial" id="telaInicial">
+    <h1>Aventura Épica!</h1>
+    <p>Bem-vindo, jovem explorador! Clique abaixo para iniciar sua jornada.</p>
+    <button onclick="iniciarAventura()">Iniciar</button>
+  </div>
+
+  <!-- Tela da aventura -->
+  <div id="aventura">
+    <h2>Capítulo 1: O Começo da Jornada</h2>
+    <p>Sua aventura começa aqui. Prepare-se para explorar terras misteriosas e enfrentar desafios incríveis!</p>
+  </div>
+
+  <script>
+    function iniciarAventura() {
+      // Esconde a tela inicial
+      document.getElementById('telaInicial').style.display = 'none';
+      // Mostra a tela da aventura
+      document.getElementById('aventura').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
